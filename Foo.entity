@@ -1,0 +1,8 @@
+
+@DbTable("T_FOO")
+Foo {
+  id   : int    { @Id @GeneratedValue(SEQUENCE, seq_foo_id)};  
+  name : string { @NotNull @NotBlank } ;
+
+}
+
